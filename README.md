@@ -5,7 +5,7 @@
 - **Project Name**: Erode House
 - **Project Type**: `architecture`
 - **Repository**: `https://github.com/aswaa006/erhouse`
-- **Entrypoint**: `scene/house-assembly.ts`
+- **Entrypoint**: `scene/house-assembly.ts` #
 
 ## Included Rooms (7 Connected Environments)
 
