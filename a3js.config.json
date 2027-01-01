@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "Erode House",
+  "type": "threejs",
+  "framework": "vite",
+  "packageManager": "npm",
+  "installCommand": "npm ci --no-audit --no-fund",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "entryPoint": "index.html"
+}
