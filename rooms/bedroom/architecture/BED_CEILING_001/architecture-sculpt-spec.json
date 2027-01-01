@@ -1,0 +1,41 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "BED_CEILING_001",
+  "kindType": "ceiling",
+  "name": "Bedroom Cream Plaster Ceiling",
+  "dimensions": {
+    "width": 3.25,
+    "height": 0.1,
+    "depth": 3.65,
+    "estimated": true
+  },
+  "position": [
+    0.0,
+    3.0,
+    0.0
+  ],
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "materials": [
+    {
+      "id": "ceiling_cream",
+      "baseColor": "#e6d8d4",
+      "roughness": 0.9,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Matte off-white/cream plaster ceiling"
+  ],
+  "sourceImages": [
+    "IMG_003",
+    "IMG_004",
+    "IMG_006"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.88
+}

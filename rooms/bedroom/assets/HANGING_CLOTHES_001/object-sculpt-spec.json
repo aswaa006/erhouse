@@ -1,0 +1,12 @@
+{
+  "targetName": "HANGING_CLOTHES_001",
+  "targetId": "hanging_clothes_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_003",
+    "IMG_004",
+    "IMG_005"
+  ],
+  "category": "small-accessory",
+  "description": "Hanging garments and belt on clothes rack"
+}

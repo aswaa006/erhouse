@@ -1,0 +1,53 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "WARDROBE_001",
+  "kindType": "built-in",
+  "name": "Floor-to-Ceiling Turquoise & Blue Wave-Panel Wardrobe",
+  "dimensions": {
+    "width": 0.52,
+    "height": 2.95,
+    "depth": 3.65,
+    "estimated": true
+  },
+  "position": [
+    -1.365,
+    0.0,
+    0.0
+  ],
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "materials": [
+    {
+      "id": "wardrobe_turquoise",
+      "baseColor": "#72c4dd",
+      "roughness": 0.36,
+      "metalness": 0.05
+    },
+    {
+      "id": "wardrobe_blue",
+      "baseColor": "#0f8ec7",
+      "roughness": 0.36,
+      "metalness": 0.05
+    }
+  ],
+  "surfaceDetails": [
+    "Upper loft cabinets spanning full wall",
+    "Two middle double-door bays with curved wave blue lower panels",
+    "Bottom twin-door cabinets",
+    "Metallic curved handles & locks",
+    "Open dressing-table alcove on -Z end"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_002",
+    "IMG_003",
+    "IMG_004",
+    "IMG_006"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.95
+}

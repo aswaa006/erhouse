@@ -1,0 +1,20 @@
+{
+  "kind": "img2threejs.spatial-layout",
+  "version": 1,
+  "roomId": "BATHROOM_001",
+  "roomBounds": { "width": 1.50, "depth": 1.15, "height": 2.95 },
+  "placements": [
+    { "id": "BATH_FLOOR_001", "kind": "architecture", "position": [0.06, -0.04, 0], "rotation": [0, 0, 0], "bounds": [1.62, 0.08, 1.15] },
+    { "id": "BATH_CEILING_001", "kind": "architecture", "position": [0, 2.95, 0], "rotation": [0, 0, 0], "bounds": [1.50, 0.08, 1.15] },
+    { "id": "BATH_WALL_WEST_001", "kind": "architecture", "position": [-0.75, 0, 0], "rotation": [0, 0, 0], "bounds": [0.14, 2.95, 1.15] },
+    { "id": "BATH_WALL_EAST_001", "kind": "architecture", "position": [0.75, 0, 0], "rotation": [0, 0, 0], "bounds": [0.14, 2.95, 1.15] },
+    { "id": "BATH_WALL_NORTH_001", "kind": "architecture", "position": [0, 0, -0.575], "rotation": [0, 0, 0], "bounds": [1.50, 2.95, 0.14] },
+    { "id": "BATH_WALL_SOUTH_001", "kind": "architecture", "position": [0, 0, 0.575], "rotation": [0, 0, 0], "bounds": [1.50, 2.95, 0.14] },
+    { "id": "GEYSER_001", "kind": "object", "position": [-0.55, 2.28, -0.34], "rotation": [0, 1.5708, 0], "bounds": [0.30, 0.52, 0.30], "wallMounted": true },
+    { "id": "BATH_LIGHT_001", "kind": "object", "position": [-0.66, 2.38, -0.04], "rotation": [0, 1.5708, 0], "bounds": [0.12, 0.16, 0.10], "wallMounted": true },
+    { "id": "WATER_TAPS_001", "kind": "object", "position": [-0.66, 0.88, -0.04], "rotation": [0, 1.5708, 0], "bounds": [0.32, 0.14, 0.14], "wallMounted": true },
+    { "id": "CORNER_SHELVES_001", "kind": "object", "position": [0.54, 1.62, -0.38], "rotation": [0, 0, 0], "bounds": [0.34, 0.55, 0.34], "wallMounted": true },
+    { "id": "TOILETRY_CONTAINERS_001", "kind": "object", "position": [0.54, 1.64, -0.38], "rotation": [0, 0, 0], "bounds": [0.30, 0.72, 0.30], "wallMounted": true },
+    { "id": "BUCKET_MUG_001", "kind": "object", "position": [-0.46, 0, 0.28], "rotation": [0, 0.4, 0], "bounds": [0.32, 0.34, 0.32] }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "targetName": "AC_UNIT_001",
+  "targetId": "ac_unit_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_006"
+  ],
+  "category": "electronics-appliance",
+  "description": "White wall-mounted split air conditioner above window"
+}

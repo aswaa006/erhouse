@@ -1,0 +1,11 @@
+{
+  "targetName": "PILLOW_001",
+  "targetId": "pillow_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_005",
+    "IMG_006"
+  ],
+  "category": "small-accessory",
+  "description": "Cream floral-patterned pillow at head of bed"
+}

@@ -1,0 +1,13 @@
+{
+  "targetName": "MEDALS_001",
+  "targetId": "medals_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "decorative-object",
+  "description": "Cluster of sports medals on ribbons hanging on green door corner"
+}

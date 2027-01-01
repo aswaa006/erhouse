@@ -1,0 +1,12 @@
+{
+  "targetName": "RACK_001",
+  "targetId": "rack_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003"
+  ],
+  "geometryFactoryRef": null,
+  "category": "storage-unit",
+  "description": "4-shelf dark grey slotted-angle metal storage rack with bags and Luminous box"
+}

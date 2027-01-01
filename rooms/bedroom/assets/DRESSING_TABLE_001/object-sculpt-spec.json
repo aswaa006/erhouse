@@ -1,0 +1,12 @@
+{
+  "targetName": "DRESSING_TABLE_001",
+  "targetId": "dressing_table_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_002",
+    "IMG_006"
+  ],
+  "category": "major-furniture",
+  "description": "Light wood dressing table with drawer and tucked stool"
+}

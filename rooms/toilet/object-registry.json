@@ -1,0 +1,13 @@
+{
+  "kind": "img2threejs.object-registry",
+  "version": 1,
+  "roomId": "TOILET_ROOM_001",
+  "objects": [
+    { "id": "SQUAT_TOILET_001", "factoryPath": "assets/SQUAT_TOILET_001/createModel.ts", "description": "Indian-style ceramic squat pan with contoured rim, ridged left/right foot rests, sloped basin, and dark central drain" },
+    { "id": "TOILET_TAP_001", "factoryPath": "assets/TOILET_TAP_001/createModel.ts", "description": "Chrome wall-mounted water tap on the north wall above the buckets" },
+    { "id": "TOILET_BUCKETS_001", "factoryPath": "assets/TOILET_BUCKETS_001/createModel.ts", "description": "Large terracotta-brown plastic bucket and smaller yellow plastic bucket/mug on the raised platform" },
+    { "id": "TOILET_SHELVES_001", "factoryPath": "assets/TOILET_SHELVES_001/createModel.ts", "description": "Two black rounded corner shelves mounted in the south-east corner" },
+    { "id": "TOILET_BOTTLES_001", "factoryPath": "assets/TOILET_BOTTLES_001/createModel.ts", "description": "Blue toilet-cleaner bottle, steel bowl, white pump bottle, and pink refill pouch on the corner shelves" },
+    { "id": "TOILET_LIGHT_001", "factoryPath": "assets/TOILET_LIGHT_001/createModel.ts", "description": "High wall-mounted bulb on the west wall" }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "kind": "img2threejs.asset-dependencies",
+  "version": 1,
+  "nodes": {
+    "FLOOR_001": {
+      "id": "FLOOR_001",
+      "kind": "architecture",
+      "path": "architecture/FLOOR_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "CEILING_001": {
+      "id": "CEILING_001",
+      "kind": "architecture",
+      "path": "architecture/CEILING_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "WALL_WEST_001": {
+      "id": "WALL_WEST_001",
+      "kind": "architecture",
+      "path": "architecture/WALL_WEST_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "WALL_EAST_001": {
+      "id": "WALL_EAST_001",
+      "kind": "architecture",
+      "path": "architecture/WALL_EAST_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "WALL_NORTH_001": {
+      "id": "WALL_NORTH_001",
+      "kind": "architecture",
+      "path": "architecture/WALL_NORTH_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003"
+      ],
+      "currentVersion": "v2"
+    },
+    "WALL_SOUTH_001": {
+      "id": "WALL_SOUTH_001",
+      "kind": "architecture",
+      "path": "architecture/WALL_SOUTH_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "DOOR_KITCHEN_001": {
+      "id": "DOOR_KITCHEN_001",
+      "kind": "architecture",
+      "path": "architecture/DOOR_KITCHEN_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "DOOR_GREEN_001": {
+      "id": "DOOR_GREEN_001",
+      "kind": "architecture",
+      "path": "architecture/DOOR_GREEN_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "DOOR_WOOD_001": {
+      "id": "DOOR_WOOD_001",
+      "kind": "architecture",
+      "path": "architecture/DOOR_WOOD_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003"
+      ],
+      "currentVersion": "v2"
+    },
+    "WINDOW_MAIN_001": {
+      "id": "WINDOW_MAIN_001",
+      "kind": "architecture",
+      "path": "architecture/WINDOW_MAIN_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "WINDOW_BALCONY_001": {
+      "id": "WINDOW_BALCONY_001",
+      "kind": "architecture",
+      "path": "architecture/WINDOW_BALCONY_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003"
+      ],
+      "currentVersion": "v2"
+    },
+    "WINDOW_GREEN_SIDE_001": {
+      "id": "WINDOW_GREEN_SIDE_001",
+      "kind": "architecture",
+      "path": "architecture/WINDOW_GREEN_SIDE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "ARCH_OPENING_001": {
+      "id": "ARCH_OPENING_001",
+      "kind": "architecture",
+      "path": "architecture/ARCH_OPENING_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "DISPLAY_NICHE_001": {
+      "id": "DISPLAY_NICHE_001",
+      "kind": "architecture",
+      "path": "architecture/DISPLAY_NICHE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_004"
+      ],
+      "currentVersion": "v2"
+    },
+    "CHAIR_PLASTIC_001": {
+      "id": "CHAIR_PLASTIC_001",
+      "kind": "object",
+      "path": "assets/CHAIR_PLASTIC_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "CHAIR_PLASTIC_002": {
+      "id": "CHAIR_PLASTIC_002",
+      "kind": "object",
+      "path": "assets/CHAIR_PLASTIC_002",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "TV_STAND_001": {
+      "id": "TV_STAND_001",
+      "kind": "object",
+      "path": "assets/TV_STAND_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "TV_CRT_001": {
+      "id": "TV_CRT_001",
+      "kind": "object",
+      "path": "assets/TV_CRT_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "RACK_001": {
+      "id": "RACK_001",
+      "kind": "object",
+      "path": "assets/RACK_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003"
+      ],
+      "currentVersion": "v1"
+    },
+    "LG_BOX_001": {
+      "id": "LG_BOX_001",
+      "kind": "object",
+      "path": "assets/LG_BOX_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "STUDY_DESK_001": {
+      "id": "STUDY_DESK_001",
+      "kind": "object",
+      "path": "assets/STUDY_DESK_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003"
+      ],
+      "currentVersion": "v1"
+    },
+    "LAPTOP_TABLE_001": {
+      "id": "LAPTOP_TABLE_001",
+      "kind": "object",
+      "path": "assets/LAPTOP_TABLE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "LAPTOP_001": {
+      "id": "LAPTOP_001",
+      "kind": "object",
+      "path": "assets/LAPTOP_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "COFFEE_TABLE_001": {
+      "id": "COFFEE_TABLE_001",
+      "kind": "object",
+      "path": "assets/COFFEE_TABLE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "ELEC_BOX_001": {
+      "id": "ELEC_BOX_001",
+      "kind": "object",
+      "path": "assets/ELEC_BOX_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003"
+      ],
+      "currentVersion": "v1"
+    },
+    "CALENDAR_001": {
+      "id": "CALENDAR_001",
+      "kind": "object",
+      "path": "assets/CALENDAR_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "MEDALS_001": {
+      "id": "MEDALS_001",
+      "kind": "object",
+      "path": "assets/MEDALS_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "CLOCK_001": {
+      "id": "CLOCK_001",
+      "kind": "object",
+      "path": "assets/CLOCK_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "REMOTE_001": {
+      "id": "REMOTE_001",
+      "kind": "object",
+      "path": "assets/REMOTE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003"
+      ],
+      "currentVersion": "v1"
+    },
+    "BOTTLE_YELLOW_001": {
+      "id": "BOTTLE_YELLOW_001",
+      "kind": "object",
+      "path": "assets/BOTTLE_YELLOW_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    },
+    "CHARACTER_001": {
+      "id": "CHARACTER_001",
+      "kind": "object",
+      "path": "assets/CHARACTER_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [
+        "FLOOR_001"
+      ],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_003",
+        "IMG_004"
+      ],
+      "currentVersion": "v1"
+    }
+  }
+}

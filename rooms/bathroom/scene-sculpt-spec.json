@@ -1,0 +1,18 @@
+{
+  "kind": "img2threejs.scene-sculpt-spec",
+  "version": 1,
+  "roomId": "BATHROOM_001",
+  "dimensionsMeters": { "widthX": 1.50, "depthZ": 1.15, "heightY": 2.95 },
+  "houseConnection": {
+    "connectedRoom": "UTILITY_ROOM_001",
+    "doorId": "UTILITY_DOOR_001",
+    "worldOffset": [-0.25, 0.0, -4.48],
+    "doorWorldPosition": [0.56, 0.0, -4.48]
+  },
+  "materials": {
+    "lowerWallTiles": "Beige marbled ceramic tiles (0.25x0.33m grid) with subtle grout lines up to y=2.05m",
+    "upperWallPlaster": "Pale pink painted plaster (#ecd8dc) from y=2.05m to y=2.95m",
+    "floor": "Dark green-black wet mottled stone floor (#16201c) with subtle moisture reflections",
+    "door": "Muted green painted wooden paneled door (#84b380) with metal handle and slide latch"
+  }
+}

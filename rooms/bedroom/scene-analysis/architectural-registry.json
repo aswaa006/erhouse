@@ -1,0 +1,16 @@
+{
+  "kind": "img2threejs.architectural-registry",
+  "version": 1,
+  "roomId": "BEDROOM_001",
+  "components": [
+    {"archId": "BED_FLOOR_001", "kind": "floor", "factoryPath": "architecture/BED_FLOOR_001/createComponent.ts", "factoryExport": "createBEDFLOOR001", "sources": ["IMG_002", "IMG_003", "IMG_004", "IMG_005", "IMG_006"]},
+    {"archId": "BED_CEILING_001", "kind": "ceiling", "factoryPath": "architecture/BED_CEILING_001/createComponent.ts", "factoryExport": "createBEDCEILING001", "sources": ["IMG_003", "IMG_004", "IMG_006"]},
+    {"archId": "BED_WALL_WEST_001", "kind": "wall", "factoryPath": "architecture/BED_WALL_WEST_001/createComponent.ts", "factoryExport": "createBEDWALLWEST001", "sources": ["IMG_001", "IMG_003", "IMG_004", "IMG_006"]},
+    {"archId": "BED_WALL_EAST_001", "kind": "wall", "factoryPath": "architecture/BED_WALL_EAST_001/createComponent.ts", "factoryExport": "createBEDWALLEAST001", "sources": ["IMG_003", "IMG_004", "IMG_005", "IMG_006"]},
+    {"archId": "BED_WALL_NORTH_001", "kind": "wall", "factoryPath": "architecture/BED_WALL_NORTH_001/createComponent.ts", "factoryExport": "createBEDWALLNORTH001", "sources": ["IMG_001", "IMG_006"]},
+    {"archId": "BED_WALL_SOUTH_001", "kind": "wall", "factoryPath": "architecture/BED_WALL_SOUTH_001/createComponent.ts", "factoryExport": "createBEDWALLSOUTH001", "sources": ["IMG_002", "IMG_003", "IMG_004", "IMG_005"]},
+    {"archId": "BED_DOOR_001", "kind": "door", "factoryPath": "architecture/BED_DOOR_001/createComponent.ts", "factoryExport": "createBEDDOOR001", "sources": ["IMG_002", "IMG_003", "IMG_004", "IMG_005"]},
+    {"archId": "BED_WINDOW_001", "kind": "window", "factoryPath": "architecture/BED_WINDOW_001/createComponent.ts", "factoryExport": "createBEDWINDOW001", "sources": ["IMG_001", "IMG_006"]},
+    {"archId": "WARDROBE_001", "kind": "built-in", "factoryPath": "architecture/WARDROBE_001/createComponent.ts", "factoryExport": "createWARDROBE001", "sources": ["IMG_001", "IMG_002", "IMG_003", "IMG_004", "IMG_006"]}
+  ]
+}

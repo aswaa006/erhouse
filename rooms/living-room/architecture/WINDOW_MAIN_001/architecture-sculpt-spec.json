@@ -1,0 +1,50 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "WINDOW_MAIN_001",
+  "kindType": "window",
+  "name": "Large 3-Bay Barred Window with Brown Curtains",
+  "dimensions": {
+    "width": 0.16,
+    "height": 1.32,
+    "depth": 1.85,
+    "estimated": true
+  },
+  "position": [
+    1.7,
+    0.92,
+    -0.35
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "frame_green",
+      "baseColor": "#75a67c",
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    {
+      "id": "curtain_brown",
+      "baseColor": "#7c5c48",
+      "roughness": 0.85,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Green 3-bay frame",
+    "Vertical & horizontal steel security grills",
+    "Frosted/clear glass",
+    "Curtain rod & pleated brown curtains"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.93
+}

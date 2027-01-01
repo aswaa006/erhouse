@@ -1,0 +1,13 @@
+{
+  "targetName": "LAPTOP_001",
+  "targetId": "laptop_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "electronics-appliance",
+  "description": "Open black/silver laptop computer on folding tray table"
+}

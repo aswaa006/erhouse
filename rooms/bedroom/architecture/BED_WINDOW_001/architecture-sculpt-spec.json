@@ -1,0 +1,43 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "BED_WINDOW_001",
+  "kindType": "window",
+  "name": "Green-Framed Barred Bedroom Window",
+  "dimensions": {
+    "width": 1.65,
+    "height": 1.32,
+    "depth": 0.18,
+    "estimated": true
+  },
+  "position": [
+    0.08,
+    1.56,
+    -1.825
+  ],
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "materials": [
+    {
+      "id": "frame_green",
+      "baseColor": "#66966e",
+      "roughness": 0.45,
+      "metalness": 0.02
+    }
+  ],
+  "surfaceDetails": [
+    "3-bay green frame",
+    "Vertical & horizontal metal security bars",
+    "Glazed pane",
+    "Curtain rod"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_006"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.92
+}

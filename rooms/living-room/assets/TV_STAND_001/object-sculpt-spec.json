@@ -1,0 +1,12 @@
+{
+  "targetName": "TV_STAND_001",
+  "targetId": "tv_stand_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_002",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "major-furniture",
+  "description": "Wooden 3-tier television stand in front of display niche"
+}

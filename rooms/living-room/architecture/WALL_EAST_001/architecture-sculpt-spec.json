@@ -1,0 +1,51 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "WALL_EAST_001",
+  "kindType": "wall",
+  "name": "East Wall (Large Barred Window, Wooden Door, Tube Light)",
+  "dimensions": {
+    "width": 0.16,
+    "height": 2.95,
+    "depth": 4.8,
+    "estimated": true
+  },
+  "position": [
+    1.78,
+    0.0,
+    0.0
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "wall_peach",
+      "baseColor": "#ebd3c1",
+      "roughness": 0.86,
+      "metalness": 0.0
+    },
+    {
+      "id": "skirting_green",
+      "baseColor": "#8db888",
+      "roughness": 0.55,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Pale peach/cream matte paint",
+    "10cm green skirting",
+    "Large 3-bay window cutout",
+    "Wooden balcony door cutout",
+    "High tube light fixture"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.9
+}

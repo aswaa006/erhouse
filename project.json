@@ -1,0 +1,13 @@
+{
+  "kind": "img2threejs.project",
+  "version": 1,
+  "name": "Erode House",
+  "owner": "aswaa006",
+  "project": "erhouse",
+  "repository": "aswaa006/erhouse",
+  "projectType": "architecture",
+  "description": "Complete 7-room procedural Three.js house environment (living room, bedroom, kitchen, computer room, utility corridor, bathroom, and toilet) built with A3JS.",
+  "mode": "house-mode-b",
+  "entrypoint": "scene/house-assembly.ts",
+  "roomsDir": "rooms"
+}

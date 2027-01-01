@@ -1,0 +1,14 @@
+{
+  "targetName": "BED_FRAME_001",
+  "targetId": "bed_frame_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004",
+    "IMG_005",
+    "IMG_006"
+  ],
+  "category": "major-furniture",
+  "description": "Black painted metal tubular bed frame"
+}

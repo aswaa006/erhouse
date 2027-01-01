@@ -1,0 +1,41 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "DOOR_WOOD_001",
+  "kindType": "door",
+  "name": "Paneled Wooden Balcony Door",
+  "dimensions": {
+    "width": 0.16,
+    "height": 2.08,
+    "depth": 0.86,
+    "estimated": true
+  },
+  "position": [
+    1.7,
+    0.0,
+    -1.92
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "wood_door",
+      "baseColor": "#9c6b43",
+      "roughness": 0.48,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Carved wooden door panels with center diamond motif",
+    "Metal handle & bottom door stopper"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.9
+}

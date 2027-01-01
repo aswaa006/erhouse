@@ -1,0 +1,48 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "WINDOW_BALCONY_001",
+  "kindType": "window",
+  "name": "North Study Window with Steel Bars & Curtains",
+  "dimensions": {
+    "width": 1.25,
+    "height": 1.3,
+    "depth": 0.16,
+    "estimated": true
+  },
+  "position": [
+    0.85,
+    0.92,
+    -2.4
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "frame_green",
+      "baseColor": "#75a67c",
+      "roughness": 0.5,
+      "metalness": 0.0
+    },
+    {
+      "id": "curtain_brown",
+      "baseColor": "#7c5c48",
+      "roughness": 0.85,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Green frame",
+    "Vertical steel bars",
+    "Brown curtains on left and right"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.9
+}

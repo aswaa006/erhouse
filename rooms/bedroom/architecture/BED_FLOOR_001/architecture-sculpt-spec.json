@@ -1,0 +1,43 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "BED_FLOOR_001",
+  "kindType": "floor",
+  "name": "Speckled Green-Grey Terrazzo Bedroom Floor",
+  "dimensions": {
+    "width": 3.25,
+    "height": 0.08,
+    "depth": 3.65,
+    "estimated": true
+  },
+  "position": [
+    0.0,
+    -0.04,
+    0.0
+  ],
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "materials": [
+    {
+      "id": "terrazzo_floor",
+      "baseColor": "#8f9888",
+      "roughness": 0.38,
+      "metalness": 0.02
+    }
+  ],
+  "surfaceDetails": [
+    "Speckled green-grey terrazzo mosaic tiles with grout"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004",
+    "IMG_005",
+    "IMG_006"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.92
+}

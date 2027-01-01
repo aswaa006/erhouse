@@ -1,0 +1,26 @@
+{
+  "kind": "img2threejs.camera-poses",
+  "version": 1,
+  "roomId": "TOILET_ROOM_001",
+  "worldOffset": [-0.25, 0.0, -5.62],
+  "views": [
+    {
+      "id": "VIEW_01",
+      "file": "references/view_01_inward.jpg",
+      "description": "From UTILITY_DOOR_002 looking west (-X) into toilet room, showing raised stone platform, Indian squat toilet, terracotta and yellow buckets, chrome tap, wall tiles, ventilator, and west wall light.",
+      "position": [0.95, 1.38, 0.0],
+      "target": [-0.75, 0.85, 0.0],
+      "fovDeg": 58,
+      "confidence": 0.92
+    },
+    {
+      "id": "VIEW_02",
+      "file": "references/view_02_outward.jpg",
+      "description": "From above squat toilet looking east (+X) out through open UTILITY_DOOR_002 into utility corridor, showing two black corner shelves with blue cleaner bottle, Dettol bottle, and pink pouch.",
+      "position": [-0.55, 1.48, 0.02],
+      "target": [1.30, 1.05, 0.0],
+      "fovDeg": 58,
+      "confidence": 0.90
+    }
+  ]
+}

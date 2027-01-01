@@ -1,0 +1,13 @@
+{
+  "targetName": "TOWEL_ROD_001",
+  "targetId": "towel_rod_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_003",
+    "IMG_004",
+    "IMG_005",
+    "IMG_006"
+  ],
+  "category": "built-in-fixture",
+  "description": "Stainless steel wall towel rod on +X wall"
+}

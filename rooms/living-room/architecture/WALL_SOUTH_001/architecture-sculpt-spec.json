@@ -1,0 +1,50 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "WALL_SOUTH_001",
+  "kindType": "wall",
+  "name": "South Wall (Arched Opening & Teal Display Niche)",
+  "dimensions": {
+    "width": 3.4,
+    "height": 2.95,
+    "depth": 0.16,
+    "estimated": true
+  },
+  "position": [
+    0.0,
+    0.0,
+    2.48
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "wall_peach",
+      "baseColor": "#ebd3c1",
+      "roughness": 0.86,
+      "metalness": 0.0
+    },
+    {
+      "id": "skirting_green",
+      "baseColor": "#8db888",
+      "roughness": 0.55,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Pale peach paint",
+    "Green skirting",
+    "Cusped arch opening",
+    "Built-in teal display niche",
+    "Switchboard"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.9
+}

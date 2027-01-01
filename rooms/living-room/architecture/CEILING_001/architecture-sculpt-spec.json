@@ -1,0 +1,42 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "CEILING_001",
+  "kindType": "ceiling",
+  "name": "Cream Painted Ceiling with Fluorescent Fixture",
+  "dimensions": {
+    "width": 3.4,
+    "height": 0.1,
+    "depth": 4.8,
+    "estimated": true
+  },
+  "position": [
+    0.0,
+    3.0,
+    0.0
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "ceiling_cream",
+      "baseColor": "#ead7c8",
+      "roughness": 0.88,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Matte cream plaster ceiling with warm bounce"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.88
+}

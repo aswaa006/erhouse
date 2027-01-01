@@ -1,0 +1,12 @@
+{
+  "targetName": "ELEC_BOX_001",
+  "targetId": "elec_box_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003"
+  ],
+  "geometryFactoryRef": null,
+  "category": "built-in-fixture",
+  "description": "Wall-mounted white metal electrical distribution cabinet above rack"
+}

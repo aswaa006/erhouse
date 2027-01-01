@@ -1,0 +1,11 @@
+{
+  "targetName": "BED_CURTAINS_001",
+  "targetId": "bed_curtains_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_006"
+  ],
+  "category": "decorative-object",
+  "description": "Patterned olive-green curtains on window rod"
+}

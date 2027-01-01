@@ -1,0 +1,13 @@
+{
+  "targetName": "LAPTOP_TABLE_001",
+  "targetId": "laptop_table_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "smaller-furniture",
+  "description": "Pink/red folding C-frame laptop tray table"
+}

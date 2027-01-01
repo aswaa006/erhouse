@@ -1,0 +1,157 @@
+{
+  "kind": "img2threejs.scene-state",
+  "version": 1,
+  "roomId": "BEDROOM_001",
+  "roomName": "Connected Bedroom",
+  "createdAt": "2026-12-28T13:41:03.809432+00:00",
+  "updatedAt": "2026-12-28T13:43:22.268267+00:00",
+  "references": [
+    {
+      "imageId": "IMG_001",
+      "declaredViewpoint": "BED_VIEW_01",
+      "path": "references/bed_view_01.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798465232987_b1093130.jpg",
+      "sha256": "70b95f829c6dd44d17a9ac3be14420f2f7752565205a7dc6d86228d4b96e37e1"
+    },
+    {
+      "imageId": "IMG_002",
+      "declaredViewpoint": "BED_VIEW_02",
+      "path": "references/bed_view_02.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798465233077_b7615935.jpg",
+      "sha256": "32d8730545599a8418a8a14fa7bd03569958cbc3b762c823d44117f387f00caa"
+    },
+    {
+      "imageId": "IMG_003",
+      "declaredViewpoint": "BED_VIEW_03",
+      "path": "references/bed_view_03.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798465233118_494cd00a.jpg",
+      "sha256": "1bb68b9d311de84f79366cc3f8e3b5860c0b2d4402fc82798d16092977e489a2"
+    },
+    {
+      "imageId": "IMG_004",
+      "declaredViewpoint": "BED_VIEW_04",
+      "path": "references/bed_view_04.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798465233132_a2615adb.jpg",
+      "sha256": "7ead2d01e2ba0e64b59e6289f6e4423bbf67b06a4a0b36276db3a0fe74c5e047"
+    },
+    {
+      "imageId": "IMG_005",
+      "declaredViewpoint": "BED_VIEW_05",
+      "path": "references/bed_view_05.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798465233143_e32aad1d.jpg",
+      "sha256": "37d6fa0ca87440dab533915ca6facc9caf5060a56afbaba618213b6697a0fcb1"
+    },
+    {
+      "imageId": "IMG_006",
+      "declaredViewpoint": "BED_VIEW_06",
+      "path": "references/bed_view_06.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798465233158_74b511bb.jpg",
+      "sha256": "ea3df6fb1227e0e179f7568cbfdd82d04bace18bdb9165c891bd8c7dd7675dfe"
+    }
+  ],
+  "steps": [
+    {
+      "id": "multi-view-intake",
+      "title": "Preserve and probe all input photographs",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/probe_bed_view_01.json",
+        "scene-analysis/probe_bed_view_06.json"
+      ]
+    },
+    {
+      "id": "camera-registration",
+      "title": "Register cameras, shared landmarks, and world axes",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/camera-poses.json"
+      ]
+    },
+    {
+      "id": "scene-understanding",
+      "title": "Create SceneSculptSpec and unified room inventory",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/scene-sculpt-spec.json"
+      ]
+    },
+    {
+      "id": "object-association",
+      "title": "Associate cross-view observations into persistent IDs",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/object-registry.json"
+      ]
+    },
+    {
+      "id": "architecture-specs",
+      "title": "Author and validate ArchitectureSculptSpecs",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/architectural-registry.json"
+      ]
+    },
+    {
+      "id": "architecture-build",
+      "title": "Generate, render, and validate architectural components",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/architectural-registry.json"
+      ]
+    },
+    {
+      "id": "object-generation",
+      "title": "Run Mode A pipeline per unique physical object",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/object-registry.json"
+      ]
+    },
+    {
+      "id": "spatial-validation",
+      "title": "Validate shared world-coordinate spatial layout",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "environment-lighting",
+      "title": "Author and validate EnvironmentLightingSpec",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "scene-assembly",
+      "title": "Assemble modular Three.js scene and camera rig",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "multi-view-verification",
+      "title": "Render all viewpoints and compare against references",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "final-reports",
+      "title": "Emit scene analysis, generation, and validation reports",
+      "status": "pending",
+      "evidence": []
+    }
+  ],
+  "queues": {
+    "architecture": [],
+    "objects": []
+  },
+  "gateStatus": {
+    "multiViewIntake": "PASS",
+    "cameraRegistration": "PASS",
+    "sceneUnderstanding": "PASS",
+    "objectAssociation": "PASS",
+    "architecture": "PASS",
+    "objects": "PASS",
+    "spatialConsistency": "PENDING",
+    "environmentLighting": "PENDING",
+    "sceneAssembly": "PENDING",
+    "multiViewVerification": "PENDING"
+  }
+}

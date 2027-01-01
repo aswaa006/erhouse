@@ -1,0 +1,349 @@
+{
+  "kind": "img2threejs.object-registry",
+  "version": 1,
+  "roomId": "ROOM_001",
+  "objects": [
+    {
+      "objectId": "CHAIR_PLASTIC_001",
+      "category": "major-furniture",
+      "description": "Beige slatted plastic armchair (closer to +X / LG box side)",
+      "geometryFactoryRef": "CHAIR_PLASTIC_SHARED",
+      "factoryPath": "assets/CHAIR_PLASTIC_001/createModel.ts",
+      "factoryExport": "createPlasticArmchairModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.94,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "CHAIR_PLASTIC_002",
+      "category": "major-furniture",
+      "description": "Beige slatted plastic armchair (closer to -X / green door side)",
+      "geometryFactoryRef": "CHAIR_PLASTIC_SHARED",
+      "factoryPath": "assets/CHAIR_PLASTIC_002/createModel.ts",
+      "factoryExport": "createPlasticArmchairModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.94,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "TV_STAND_001",
+      "category": "major-furniture",
+      "description": "Wooden 3-tier television stand in front of display niche",
+      "factoryPath": "assets/TV_STAND_001/createModel.ts",
+      "factoryExport": "createTvStandModel",
+      "observations": [
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.95,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "TV_CRT_001",
+      "category": "electronics-appliance",
+      "description": "Silver 21-inch CRT television on wooden TV stand",
+      "factoryPath": "assets/TV_CRT_001/createModel.ts",
+      "factoryExport": "createCrtTelevisionModel",
+      "observations": [
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.98,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "RACK_001",
+      "category": "storage-unit",
+      "description": "4-shelf dark grey slotted-angle metal storage rack with bags and Luminous box",
+      "factoryPath": "assets/RACK_001/createModel.ts",
+      "factoryExport": "createStorageRackModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.97,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "LG_BOX_001",
+      "category": "storage-unit",
+      "description": "Large brown LG washing machine cardboard packaging carton",
+      "factoryPath": "assets/LG_BOX_001/createModel.ts",
+      "factoryExport": "createLgCartonModel",
+      "observations": [
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.98,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "STUDY_DESK_001",
+      "category": "major-furniture",
+      "description": "Blue and white kids study desk + attached chair under balcony window",
+      "factoryPath": "assets/STUDY_DESK_001/createModel.ts",
+      "factoryExport": "createStudyDeskModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.93,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "LAPTOP_TABLE_001",
+      "category": "smaller-furniture",
+      "description": "Pink/red folding C-frame laptop tray table",
+      "factoryPath": "assets/LAPTOP_TABLE_001/createModel.ts",
+      "factoryExport": "createLaptopTableModel",
+      "observations": [
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.96,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "LAPTOP_001",
+      "category": "electronics-appliance",
+      "description": "Open black/silver laptop computer on folding tray table",
+      "factoryPath": "assets/LAPTOP_001/createModel.ts",
+      "factoryExport": "createLaptopModel",
+      "observations": [
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.97,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "COFFEE_TABLE_001",
+      "category": "smaller-furniture",
+      "description": "Small cream/white molded plastic center coffee table",
+      "factoryPath": "assets/COFFEE_TABLE_001/createModel.ts",
+      "factoryExport": "createCoffeeTableModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.95,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "ELEC_BOX_001",
+      "category": "built-in-fixture",
+      "description": "Wall-mounted white metal electrical distribution cabinet above rack",
+      "factoryPath": "assets/ELEC_BOX_001/createModel.ts",
+      "factoryExport": "createElectricalBoxModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.96,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "CALENDAR_001",
+      "category": "decorative-object",
+      "description": "Wall-mounted monthly calendar between kitchen door and green door",
+      "factoryPath": "assets/CALENDAR_001/createModel.ts",
+      "factoryExport": "createCalendarModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.97,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "MEDALS_001",
+      "category": "decorative-object",
+      "description": "Cluster of sports medals on ribbons hanging on green door corner",
+      "factoryPath": "assets/MEDALS_001/createModel.ts",
+      "factoryExport": "createMedalsModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.95,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "CLOCK_001",
+      "category": "decorative-object",
+      "description": "Round wall clock mounted above arched opening",
+      "factoryPath": "assets/CLOCK_001/createModel.ts",
+      "factoryExport": "createWallClockModel",
+      "observations": [
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.92,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "REMOTE_001",
+      "category": "small-accessory",
+      "description": "Black TV remote control resting on cream coffee table",
+      "factoryPath": "assets/REMOTE_001/createModel.ts",
+      "factoryExport": "createRemoteModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_003"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.95,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "BOTTLE_YELLOW_001",
+      "category": "small-accessory",
+      "description": "Yellow plastic water bottle on floor near coffee table and chair",
+      "factoryPath": "assets/BOTTLE_YELLOW_001/createModel.ts",
+      "factoryExport": "createYellowBottleModel",
+      "observations": [
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.93,
+      "associationStatus": "resolved"
+    },
+    {
+      "objectId": "CHARACTER_001",
+      "category": "major-furniture",
+      "description": "Standing adult male human character in black shirt, black trousers, and light sneakers",
+      "factoryPath": "assets/CHARACTER_001/createModel.ts",
+      "factoryExport": "createCharacterModel",
+      "observations": [
+        {
+          "imageId": "IMG_001"
+        },
+        {
+          "imageId": "IMG_002"
+        },
+        {
+          "imageId": "IMG_003"
+        },
+        {
+          "imageId": "IMG_004"
+        }
+      ],
+      "evidenceClass": "observed",
+      "associationConfidence": 0.98,
+      "associationStatus": "resolved"
+    }
+  ],
+  "unresolvedAssociations": []
+}

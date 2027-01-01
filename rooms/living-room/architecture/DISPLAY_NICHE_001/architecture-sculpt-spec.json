@@ -1,0 +1,42 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "DISPLAY_NICHE_001",
+  "kindType": "built-in",
+  "name": "Teal-Framed Built-In Glass Display Niche",
+  "dimensions": {
+    "width": 1.18,
+    "height": 1.18,
+    "depth": 0.24,
+    "estimated": true
+  },
+  "position": [
+    0.68,
+    1.12,
+    2.4
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "niche_teal",
+      "baseColor": "#1d6f7a",
+      "roughness": 0.45,
+      "metalness": 0.05
+    }
+  ],
+  "surfaceDetails": [
+    "Teal wooden outer frame",
+    "Recessed shelves",
+    "Trophies, framed photos, decorative yellow pot"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.92
+}

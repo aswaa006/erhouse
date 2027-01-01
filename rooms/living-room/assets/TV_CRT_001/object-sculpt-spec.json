@@ -1,0 +1,12 @@
+{
+  "targetName": "TV_CRT_001",
+  "targetId": "tv_crt_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_002",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "electronics-appliance",
+  "description": "Silver 21-inch CRT television on wooden TV stand"
+}

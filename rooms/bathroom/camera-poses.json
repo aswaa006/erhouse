@@ -1,0 +1,26 @@
+{
+  "kind": "img2threejs.camera-poses",
+  "version": 1,
+  "roomId": "BATHROOM_001",
+  "worldOffset": [-0.25, 0.0, -4.48],
+  "views": [
+    {
+      "id": "VIEW_01",
+      "file": "references/view_01_outward.jpg",
+      "description": "Inside bathroom looking east (+X) out through UTILITY_DOOR_001 into utility corridor, showing washbasin, mirror, clothesline, and two black corner shelves on north wall.",
+      "position": [-0.62, 1.38, 0.05],
+      "target": [1.40, 1.15, -0.02],
+      "fovDeg": 58,
+      "confidence": 0.90
+    },
+    {
+      "id": "VIEW_02",
+      "file": "references/view_02_inward.jpg",
+      "description": "From utility corridor looking west (-X) through open UTILITY_DOOR_001 into bathroom, showing geyser, wall light, two chrome taps, red-and-white bucket with mug, beige wall tiles, and dark wet stone floor.",
+      "position": [0.95, 1.36, 0.0],
+      "target": [-0.75, 1.10, 0.0],
+      "fovDeg": 58,
+      "confidence": 0.92
+    }
+  ]
+}

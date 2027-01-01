@@ -1,0 +1,12 @@
+{
+  "targetName": "CLOTHES_RACK_001",
+  "targetId": "clothes_rack_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_003",
+    "IMG_004",
+    "IMG_005"
+  ],
+  "category": "built-in-fixture",
+  "description": "Wall-mounted black peg rack on +Z wall"
+}

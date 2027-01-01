@@ -1,0 +1,13 @@
+{
+  "targetName": "LG_BOX_001",
+  "targetId": "lg_box_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "storage-unit",
+  "description": "Large brown LG washing machine cardboard packaging carton"
+}

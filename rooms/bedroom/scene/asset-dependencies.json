@@ -1,0 +1,354 @@
+{
+  "kind": "img2threejs.asset-dependencies",
+  "version": 1,
+  "nodes": {
+    "BED_FLOOR_001": {
+      "id": "BED_FLOOR_001",
+      "kind": "architecture",
+      "path": "architecture/BED_FLOOR_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004",
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_CEILING_001": {
+      "id": "BED_CEILING_001",
+      "kind": "architecture",
+      "path": "architecture/BED_CEILING_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_WALL_WEST_001": {
+      "id": "BED_WALL_WEST_001",
+      "kind": "architecture",
+      "path": "architecture/BED_WALL_WEST_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_003",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_WALL_EAST_001": {
+      "id": "BED_WALL_EAST_001",
+      "kind": "architecture",
+      "path": "architecture/BED_WALL_EAST_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_WALL_NORTH_001": {
+      "id": "BED_WALL_NORTH_001",
+      "kind": "architecture",
+      "path": "architecture/BED_WALL_NORTH_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_WALL_SOUTH_001": {
+      "id": "BED_WALL_SOUTH_001",
+      "kind": "architecture",
+      "path": "architecture/BED_WALL_SOUTH_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004",
+        "IMG_005"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_DOOR_001": {
+      "id": "BED_DOOR_001",
+      "kind": "architecture",
+      "path": "architecture/BED_DOOR_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004",
+        "IMG_005"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_WINDOW_001": {
+      "id": "BED_WINDOW_001",
+      "kind": "architecture",
+      "path": "architecture/BED_WINDOW_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "WARDROBE_001": {
+      "id": "WARDROBE_001",
+      "kind": "architecture",
+      "path": "architecture/WARDROBE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_003",
+        "IMG_004",
+        "IMG_006"
+      ],
+      "currentVersion": "v2"
+    },
+    "BED_FRAME_001": {
+      "id": "BED_FRAME_001",
+      "kind": "object",
+      "path": "assets/BED_FRAME_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_002",
+        "IMG_003",
+        "IMG_004",
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "MATTRESS_001": {
+      "id": "MATTRESS_001",
+      "kind": "object",
+      "path": "assets/MATTRESS_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "BEDSHEET_001": {
+      "id": "BEDSHEET_001",
+      "kind": "object",
+      "path": "assets/BEDSHEET_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "PILLOW_001": {
+      "id": "PILLOW_001",
+      "kind": "object",
+      "path": "assets/PILLOW_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "FOLDED_BLANKET_001": {
+      "id": "FOLDED_BLANKET_001",
+      "kind": "object",
+      "path": "assets/FOLDED_BLANKET_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "FLOOR_MAT_001": {
+      "id": "FLOOR_MAT_001",
+      "kind": "object",
+      "path": "assets/FLOOR_MAT_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "DRESSING_TABLE_001": {
+      "id": "DRESSING_TABLE_001",
+      "kind": "object",
+      "path": "assets/DRESSING_TABLE_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "MIRROR_001": {
+      "id": "MIRROR_001",
+      "kind": "object",
+      "path": "assets/MIRROR_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_002",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "BED_CURTAINS_001": {
+      "id": "BED_CURTAINS_001",
+      "kind": "object",
+      "path": "assets/BED_CURTAINS_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_001",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "AC_UNIT_001": {
+      "id": "AC_UNIT_001",
+      "kind": "object",
+      "path": "assets/AC_UNIT_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "AC_STABILIZER_001": {
+      "id": "AC_STABILIZER_001",
+      "kind": "object",
+      "path": "assets/AC_STABILIZER_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    },
+    "CLOTHES_RACK_001": {
+      "id": "CLOTHES_RACK_001",
+      "kind": "object",
+      "path": "assets/CLOTHES_RACK_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_005"
+      ],
+      "currentVersion": "v1"
+    },
+    "HANGING_CLOTHES_001": {
+      "id": "HANGING_CLOTHES_001",
+      "kind": "object",
+      "path": "assets/HANGING_CLOTHES_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_005"
+      ],
+      "currentVersion": "v1"
+    },
+    "TOWEL_ROD_001": {
+      "id": "TOWEL_ROD_001",
+      "kind": "object",
+      "path": "assets/TOWEL_ROD_001",
+      "parent": null,
+      "materials": [],
+      "spatialDependencies": [],
+      "architectureAttachments": [],
+      "affectedViewpoints": [
+        "IMG_003",
+        "IMG_004",
+        "IMG_005",
+        "IMG_006"
+      ],
+      "currentVersion": "v1"
+    }
+  }
+}

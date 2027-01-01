@@ -1,0 +1,14 @@
+{
+  "targetName": "CHAIR_PLASTIC_002",
+  "targetId": "chair_plastic_002",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_002",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": "CHAIR_PLASTIC_SHARED",
+  "category": "major-furniture",
+  "description": "Beige slatted plastic armchair (closer to -X / green door side)"
+}

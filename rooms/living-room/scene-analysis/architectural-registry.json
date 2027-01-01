@@ -1,0 +1,21 @@
+{
+  "kind": "img2threejs.architectural-registry",
+  "version": 1,
+  "roomId": "ROOM_001",
+  "components": [
+    {"archId": "FLOOR_001", "kind": "floor", "factoryPath": "architecture/FLOOR_001/createComponent.ts", "factoryExport": "createFLOOR001", "sources": ["IMG_001", "IMG_002", "IMG_003", "IMG_004"]},
+    {"archId": "CEILING_001", "kind": "ceiling", "factoryPath": "architecture/CEILING_001/createComponent.ts", "factoryExport": "createCEILING001", "sources": ["IMG_001", "IMG_002", "IMG_003", "IMG_004"]},
+    {"archId": "WALL_WEST_001", "kind": "wall", "factoryPath": "architecture/WALL_WEST_001/createComponent.ts", "factoryExport": "createWALLWEST001", "sources": ["IMG_001", "IMG_003", "IMG_004"]},
+    {"archId": "WALL_EAST_001", "kind": "wall", "factoryPath": "architecture/WALL_EAST_001/createComponent.ts", "factoryExport": "createWALLEAST001", "sources": ["IMG_002", "IMG_003", "IMG_004"]},
+    {"archId": "WALL_NORTH_001", "kind": "wall", "factoryPath": "architecture/WALL_NORTH_001/createComponent.ts", "factoryExport": "createWALLNORTH001", "sources": ["IMG_001", "IMG_003"]},
+    {"archId": "WALL_SOUTH_001", "kind": "wall", "factoryPath": "architecture/WALL_SOUTH_001/createComponent.ts", "factoryExport": "createWALLSOUTH001", "sources": ["IMG_002", "IMG_004"]},
+    {"archId": "DOOR_KITCHEN_001", "kind": "door", "factoryPath": "architecture/DOOR_KITCHEN_001/createComponent.ts", "factoryExport": "createDOORKITCHEN001", "sources": ["IMG_001", "IMG_003", "IMG_004"]},
+    {"archId": "DOOR_GREEN_001", "kind": "door", "factoryPath": "architecture/DOOR_GREEN_001/createComponent.ts", "factoryExport": "createDOORGREEN001", "sources": ["IMG_001", "IMG_003", "IMG_004"]},
+    {"archId": "DOOR_WOOD_001", "kind": "door", "factoryPath": "architecture/DOOR_WOOD_001/createComponent.ts", "factoryExport": "createDOORWOOD001", "sources": ["IMG_002", "IMG_003"]},
+    {"archId": "WINDOW_MAIN_001", "kind": "window", "factoryPath": "architecture/WINDOW_MAIN_001/createComponent.ts", "factoryExport": "createWINDOWMAIN001", "sources": ["IMG_002", "IMG_003", "IMG_004"]},
+    {"archId": "WINDOW_BALCONY_001", "kind": "window", "factoryPath": "architecture/WINDOW_BALCONY_001/createComponent.ts", "factoryExport": "createWINDOWBALCONY001", "sources": ["IMG_001", "IMG_003"]},
+    {"archId": "WINDOW_GREEN_SIDE_001", "kind": "window", "factoryPath": "architecture/WINDOW_GREEN_SIDE_001/createComponent.ts", "factoryExport": "createWINDOWGREENSIDE001", "sources": ["IMG_001", "IMG_004"]},
+    {"archId": "ARCH_OPENING_001", "kind": "archway", "factoryPath": "architecture/ARCH_OPENING_001/createComponent.ts", "factoryExport": "createARCHOPENING001", "sources": ["IMG_004"]},
+    {"archId": "DISPLAY_NICHE_001", "kind": "built-in", "factoryPath": "architecture/DISPLAY_NICHE_001/createComponent.ts", "factoryExport": "createDISPLAYNICHE001", "sources": ["IMG_002", "IMG_004"]}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "WINDOW_GREEN_SIDE_001",
+  "kindType": "window",
+  "name": "Side Barred Window Next to Green Door",
+  "dimensions": {
+    "width": 0.16,
+    "height": 1.28,
+    "depth": 0.68,
+    "estimated": true
+  },
+  "position": [
+    -1.7,
+    0.8,
+    1.38
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "frame_green",
+      "baseColor": "#75a67c",
+      "roughness": 0.5,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Green frame",
+    "Vertical white/grey security bars",
+    "Glazed pane"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.91
+}

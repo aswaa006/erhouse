@@ -1,0 +1,13 @@
+{
+  "kind": "img2threejs.object-registry",
+  "version": 1,
+  "roomId": "BATHROOM_001",
+  "objects": [
+    { "id": "GEYSER_001", "factoryPath": "assets/GEYSER_001/createModel.ts", "description": "Wall-mounted white vertical water heater with front cover, dial, indicator, braided inlet/outlet pipes, and power cable" },
+    { "id": "WATER_TAPS_001", "factoryPath": "assets/WATER_TAPS_001/createModel.ts", "description": "Pair of wall-mounted chrome water taps with cross/lever handles and wall escutcheons" },
+    { "id": "CORNER_SHELVES_001", "factoryPath": "assets/CORNER_SHELVES_001/createModel.ts", "description": "Two black triangular wall-mounted corner shelves" },
+    { "id": "TOILETRY_CONTAINERS_001", "factoryPath": "assets/TOILETRY_CONTAINERS_001/createModel.ts", "description": "Assorted jars, shampoo bottles (Pantene-style), green mug, and soap dishes on the corner shelves" },
+    { "id": "BUCKET_MUG_001", "factoryPath": "assets/BUCKET_MUG_001/createModel.ts", "description": "Red-and-white striped plastic bucket with a cream plastic mug inside" },
+    { "id": "BATH_LIGHT_001", "factoryPath": "assets/BATH_LIGHT_001/createModel.ts", "description": "Wall-mounted compact LED/CFL light fixture next to the geyser" }
+  ]
+}

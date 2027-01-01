@@ -1,0 +1,155 @@
+{
+  "kind": "img2threejs.scene-state",
+  "version": 1,
+  "roomId": "ROOM_001",
+  "roomName": "Residential Living Room",
+  "createdAt": "2026-12-28T09:53:11.325009+00:00",
+  "updatedAt": "2026-12-28T09:58:02.513398+00:00",
+  "references": [
+    {
+      "imageId": "IMG_001",
+      "declaredViewpoint": "VIEW_01",
+      "path": "references/view_01.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798451562418_10afdfac.jpg",
+      "sha256": "9e2725d137dc159d287f33ad41ed7f60ec0dca7516d983519ce6f8ddf4473eee"
+    },
+    {
+      "imageId": "IMG_002",
+      "declaredViewpoint": "VIEW_02",
+      "path": "references/view_02.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798451562431_e37c9faf.jpg",
+      "sha256": "52e1261a49d70700c473912bf258e3acba4cfde95cb9768a8d60266347ccbd88"
+    },
+    {
+      "imageId": "IMG_003",
+      "declaredViewpoint": "VIEW_03",
+      "path": "references/view_03.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798451562444_67b6b940.jpg",
+      "sha256": "ee6408fbd7b4b54710c3630eccfb113c67ca45af469952c7125f6bc96a02aa3d"
+    },
+    {
+      "imageId": "IMG_004",
+      "declaredViewpoint": "VIEW_04",
+      "path": "references/view_04.jpg",
+      "originalPath": "C:\\Users\\ASWATH\\.gemini\\antigravity\\brain\\dedd98d8-8d5b-4618-a25c-7961144d30c2\\.user_uploaded\\media_1798451562459_3e4a6c41.jpg",
+      "sha256": "046b7516fb290ce945efdd6400690d33e053d77b94a3f5d6bde89f30b802c3ea"
+    }
+  ],
+  "steps": [
+    {
+      "id": "multi-view-intake",
+      "title": "Preserve and probe all input photographs",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/probe_view_01.json",
+        "scene-analysis/probe_view_02.json",
+        "scene-analysis/probe_view_03.json",
+        "scene-analysis/probe_view_04.json"
+      ]
+    },
+    {
+      "id": "camera-registration",
+      "title": "Register cameras, shared landmarks, and world axes",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/camera-poses.json"
+      ]
+    },
+    {
+      "id": "scene-understanding",
+      "title": "Create SceneSculptSpec and unified room inventory",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/scene-sculpt-spec.json"
+      ]
+    },
+    {
+      "id": "object-association",
+      "title": "Associate cross-view observations into persistent IDs",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/object-registry.json"
+      ]
+    },
+    {
+      "id": "architecture-specs",
+      "title": "Author and validate ArchitectureSculptSpecs",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/architectural-registry.json"
+      ]
+    },
+    {
+      "id": "architecture-build",
+      "title": "Generate, render, and validate architectural components",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/architectural-registry.json"
+      ]
+    },
+    {
+      "id": "object-generation",
+      "title": "Run Mode A pipeline per unique physical object",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/object-registry.json"
+      ]
+    },
+    {
+      "id": "spatial-validation",
+      "title": "Validate shared world-coordinate spatial layout",
+      "status": "done",
+      "evidence": [
+        "scene-analysis/spatial-layout.json"
+      ]
+    },
+    {
+      "id": "environment-lighting",
+      "title": "Author and validate EnvironmentLightingSpec",
+      "status": "done",
+      "evidence": [
+        "environment/lighting/environment-lighting-spec.json"
+      ]
+    },
+    {
+      "id": "scene-assembly",
+      "title": "Assemble modular Three.js scene and camera rig",
+      "status": "done",
+      "evidence": [
+        "scene/scene-assembly.ts"
+      ]
+    },
+    {
+      "id": "multi-view-verification",
+      "title": "Render all viewpoints and compare against references",
+      "status": "done",
+      "evidence": [
+        "final-renders/comparison-sheet.png"
+      ]
+    },
+    {
+      "id": "final-reports",
+      "title": "Emit scene analysis, generation, and validation reports",
+      "status": "done",
+      "evidence": [
+        "reports/validation-report.md"
+      ]
+    }
+  ],
+  "queues": {
+    "architecture": [],
+    "objects": []
+  },
+  "gateStatus": {
+    "multiViewIntake": "PASS",
+    "cameraRegistration": "PASS",
+    "sceneUnderstanding": "PASS",
+    "objectAssociation": "PASS",
+    "architecture": "PASS",
+    "objects": "PASS",
+    "spatialConsistency": "PASS",
+    "environmentLighting": "PASS",
+    "sceneAssembly": "PASS",
+    "multiViewVerification": "PASS"
+  }
+}

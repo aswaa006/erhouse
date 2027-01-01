@@ -1,0 +1,18 @@
+{
+  "kind": "img2threejs.environment-lighting-spec",
+  "version": 1,
+  "roomId": "TOILET_ROOM_001",
+  "sources": [
+    {
+      "id": "TOILET_BULB_001",
+      "type": "PointLight",
+      "color": "#f6f8ff",
+      "intensity": 1.25,
+      "distance": 5.5,
+      "decay": 1.8,
+      "position": [-0.48, 2.42, 0.0],
+      "description": "High cool-white bulb on west wall illuminating the squat toilet, raised platform, and tiled walls"
+    }
+  ],
+  "atmosphere": "Compact residential Indian-style toilet room with cool-white wall bulb and subtle reflections on the dark green-grey stone platform"
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "img2threejs.house-registry",
+  "version": 1,
+  "houseId": "my-house",
+  "rooms": [
+    "rooms/living-room",
+    "rooms/bedroom",
+    "rooms/kitchen",
+    "rooms/next-room",
+    "rooms/utility-room",
+    "rooms/bathroom",
+    "rooms/toilet"
+  ],
+  "connections": [
+    { "from": "living-room", "to": "kitchen", "via": "KITCHEN_DOOR_001" },
+    { "from": "living-room", "to": "next-room", "via": "DOOR_GREEN_001" },
+    { "from": "living-room", "to": "bedroom", "via": "ARCH_OPENING_001 + BED_DOOR_001" },
+    { "from": "living-room", "to": "utility-room", "via": "ARCH_OPENING_001" },
+    { "from": "utility-room", "to": "bathroom", "via": "UTILITY_DOOR_001" },
+    { "from": "utility-room", "to": "toilet", "via": "UTILITY_DOOR_002" }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "ARCH_OPENING_001",
+  "kindType": "archway",
+  "name": "Cusped Archway Opening on South Wall",
+  "dimensions": {
+    "width": 0.96,
+    "height": 2.15,
+    "depth": 0.18,
+    "estimated": true
+  },
+  "position": [
+    -0.72,
+    0.0,
+    2.4
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "trim_green",
+      "baseColor": "#5f8c5e",
+      "roughness": 0.55,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Stepped ogee/cusped arch trim in green",
+    "Inner hallway alcove beyond arch"
+  ],
+  "sourceImages": [
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.9
+}

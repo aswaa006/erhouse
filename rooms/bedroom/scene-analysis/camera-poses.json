@@ -1,0 +1,87 @@
+{
+  "kind": "img2threejs.camera-poses",
+  "version": 1,
+  "roomId": "BEDROOM_001",
+  "coordinateSystem": {
+    "upAxis": "+Y",
+    "floorY": 0.0,
+    "units": "meters",
+    "originDescription": "Center of bedroom on floor plane; -X is wardrobe/dressing-table wall, +X is bed/towel-rod wall, -Z is window/AC wall, +Z is green-door/clothes-rack wall."
+  },
+  "cameras": [
+    {
+      "imageId": "IMG_001",
+      "declaredViewpoint": "BED_VIEW_01",
+      "declaredDescription": "Dressing table alcove and turquoise wardrobe close-up",
+      "position": [0.95, 1.32, 0.25],
+      "target": [-1.60, 1.28, -1.05],
+      "fovDegrees": 54.0,
+      "poseConfidence": 0.86,
+      "uncertainty": "Estimated from framing of dressing table mirror and left-center wardrobe bays."
+    },
+    {
+      "imageId": "IMG_002",
+      "declaredViewpoint": "BED_VIEW_02",
+      "declaredDescription": "View from adjoining living room arch through green bedroom door into bedroom",
+      "position": [0.88, 1.35, 3.05],
+      "target": [-0.35, 1.15, -1.40],
+      "fovDegrees": 52.0,
+      "poseConfidence": 0.88,
+      "uncertainty": "Looking from connecting vestibule (+Z) toward -Z dressing alcove and bed foot-end."
+    },
+    {
+      "imageId": "IMG_003",
+      "declaredViewpoint": "BED_VIEW_03",
+      "declaredDescription": "Wide view toward green door, clothes hanger, bed, and wardrobe",
+      "position": [0.25, 1.30, -1.45],
+      "target": [-0.15, 1.25, 1.80],
+      "fovDegrees": 65.0,
+      "poseConfidence": 0.87,
+      "uncertainty": "Camera near window/bed corner looking toward +Z door and wardrobe."
+    },
+    {
+      "imageId": "IMG_004",
+      "declaredViewpoint": "BED_VIEW_04",
+      "declaredDescription": "View from bedside looking toward green door, clothes rack, and wardrobe",
+      "position": [0.75, 1.32, -1.35],
+      "target": [-0.15, 1.28, 1.80],
+      "fovDegrees": 62.0,
+      "poseConfidence": 0.86,
+      "uncertainty": "Similar +Z orientation from closer to +X wall."
+    },
+    {
+      "imageId": "IMG_005",
+      "declaredViewpoint": "BED_VIEW_05",
+      "declaredDescription": "Diagonal view across striped bed toward green door, clothes rack, and switchboard",
+      "position": [-0.85, 1.36, -1.15],
+      "target": [0.95, 1.15, 1.55],
+      "fovDegrees": 62.0,
+      "poseConfidence": 0.85,
+      "uncertainty": "Camera near wardrobe/window corner looking diagonally toward +X/+Z corner."
+    },
+    {
+      "imageId": "IMG_006",
+      "declaredViewpoint": "BED_VIEW_06",
+      "declaredDescription": "Full view toward window, AC, curtains, dressing table, wardrobe, and bed",
+      "position": [0.05, 1.34, 1.48],
+      "target": [-0.10, 1.22, -1.80],
+      "fovDegrees": 66.0,
+      "poseConfidence": 0.89,
+      "uncertainty": "Camera near +Z door wall looking straight toward -Z window/AC wall."
+    }
+  ],
+  "landmarks": [
+    {"id": "LM_BED_WARDROBE", "description": "Turquoise & blue wave-panel built-in wardrobe", "worldApprox": [-1.35, 1.40, 0.25], "observations": [{"imageId": "IMG_001"}, {"imageId": "IMG_002"}, {"imageId": "IMG_003"}, {"imageId": "IMG_004"}, {"imageId": "IMG_006"}]},
+    {"id": "LM_DRESSING_TABLE", "description": "Wooden dressing table with tall mirror in -X/-Z alcove", "worldApprox": [-1.25, 0.95, -1.40], "observations": [{"imageId": "IMG_001"}, {"imageId": "IMG_002"}, {"imageId": "IMG_006"}]},
+    {"id": "LM_BED_STRIPED", "description": "Black metal bed with striped bedsheet", "worldApprox": [0.95, 0.45, -0.55], "observations": [{"imageId": "IMG_002"}, {"imageId": "IMG_003"}, {"imageId": "IMG_004"}, {"imageId": "IMG_005"}, {"imageId": "IMG_006"}]},
+    {"id": "LM_GREEN_DOOR", "description": "Open green bedroom door on +Z wall", "worldApprox": [1.01, 1.04, 1.82], "observations": [{"imageId": "IMG_002"}, {"imageId": "IMG_003"}, {"imageId": "IMG_004"}, {"imageId": "IMG_005"}]},
+    {"id": "LM_CLOTHES_RACK", "description": "Black wall-mounted clothes hanger with hanging garments", "worldApprox": [-0.15, 1.55, 1.80], "observations": [{"imageId": "IMG_003"}, {"imageId": "IMG_004"}, {"imageId": "IMG_005"}]}
+  ],
+  "overlapPairs": [
+    {"cameras": ["IMG_001", "IMG_006"], "sharedFeatures": ["dressing table", "mirror", "wardrobe", "curtains"]},
+    {"cameras": ["IMG_003", "IMG_004"], "sharedFeatures": ["green door", "clothes rack", "wardrobe", "bed", "floor mat"]},
+    {"cameras": ["IMG_004", "IMG_005"], "sharedFeatures": ["green door", "clothes rack", "bed", "switchboard"]},
+    {"cameras": ["IMG_005", "IMG_006"], "sharedFeatures": ["bed", "striped bedsheet", "pillow", "towel rod"]},
+    {"cameras": ["IMG_002", "IMG_006"], "sharedFeatures": ["dressing table", "wardrobe upper cabinets", "bed"]}
+  ]
+}

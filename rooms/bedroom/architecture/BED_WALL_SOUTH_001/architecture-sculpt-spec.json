@@ -1,0 +1,45 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "BED_WALL_SOUTH_001",
+  "kindType": "wall",
+  "name": "South Wall (Bedroom Doorway & Clothes Rack Wall)",
+  "dimensions": {
+    "width": 3.25,
+    "height": 2.95,
+    "depth": 0.16,
+    "estimated": true
+  },
+  "position": [
+    0.0,
+    0.0,
+    1.905
+  ],
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "materials": [
+    {
+      "id": "wall_pink",
+      "baseColor": "#ebdde0",
+      "roughness": 0.9,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Pale pink matte plaster",
+    "Green skirting",
+    "Doorway opening to living room arch",
+    "Bulb holder"
+  ],
+  "sourceImages": [
+    "IMG_002",
+    "IMG_003",
+    "IMG_004",
+    "IMG_005"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.91
+}

@@ -1,0 +1,12 @@
+{
+  "targetName": "MIRROR_001",
+  "targetId": "mirror_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_002",
+    "IMG_006"
+  ],
+  "category": "built-in-fixture",
+  "description": "Tall arched-top reflective mirror on dressing table"
+}

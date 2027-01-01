@@ -1,0 +1,19 @@
+{
+  "kind": "img2threejs.scene-sculpt-spec",
+  "version": 1,
+  "roomId": "BEDROOM_001",
+  "roomName": "Connected Bedroom",
+  "roomBoundaries": {
+    "width": 3.25,
+    "depth": 3.65,
+    "height": 2.95,
+    "dimensionSource": "estimated",
+    "estimated": true,
+    "notes": "Estimated from ~2.08m door height, ~1.95m bed length, and wardrobe proportions."
+  },
+  "inventory": {
+    "architectureCount": 9,
+    "uniqueObjectCount": 14,
+    "lightingFixtures": ["BED_TUBE_LIGHT_001", "BULB_FIXTURE_001"]
+  }
+}

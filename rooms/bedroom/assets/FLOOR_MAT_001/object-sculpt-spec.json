@@ -1,0 +1,12 @@
+{
+  "targetName": "FLOOR_MAT_001",
+  "targetId": "floor_mat_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_003",
+    "IMG_004",
+    "IMG_006"
+  ],
+  "category": "decorative-object",
+  "description": "Colourful patterned floor sleeping mat beside wardrobe"
+}

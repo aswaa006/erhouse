@@ -1,0 +1,42 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "BED_WALL_WEST_001",
+  "kindType": "wall",
+  "name": "West Wall (Behind Built-In Wardrobe & Alcove)",
+  "dimensions": {
+    "width": 0.16,
+    "height": 2.95,
+    "depth": 3.65,
+    "estimated": true
+  },
+  "position": [
+    -1.705,
+    0.0,
+    0.0
+  ],
+  "orientation": [
+    0,
+    0,
+    0
+  ],
+  "materials": [
+    {
+      "id": "wall_pink",
+      "baseColor": "#ebdde0",
+      "roughness": 0.9,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Pale pink/off-white matte plaster",
+    "Green skirting in alcove"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003",
+    "IMG_006"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.9
+}

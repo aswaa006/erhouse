@@ -1,0 +1,74 @@
+{
+  "kind": "img2threejs.camera-poses",
+  "version": 1,
+  "roomId": "KITCHEN_001",
+  "coordinateSystem": "right-handed-y-up-meters",
+  "cameras": [
+    {
+      "imageId": "VIEW_01",
+      "file": "references/view_01.jpg",
+      "declaredViewpoint": "KITCHEN_VIEW_01",
+      "description": "Facing north storage shelf wall (KITCHEN_SHELVES_001), green doorway on right, counter on left",
+      "position": [-0.15, 1.38, 0.85],
+      "target": [-0.15, 1.05, -1.32],
+      "fovDegrees": 62,
+      "sharedLandmarks": ["KITCHEN_SHELVES_001", "DOOR_KITCHEN_001", "KITCHEN_COUNTER_001", "WET_GRINDER_001"],
+      "confidence": 0.88
+    },
+    {
+      "imageId": "VIEW_02",
+      "file": "references/view_02.jpg",
+      "declaredViewpoint": "KITCHEN_VIEW_02",
+      "description": "Looking east toward DOOR_KITCHEN_001 opening into living room, RO purifier and sink on right, shelves on left",
+      "position": [-0.95, 1.38, 0.05],
+      "target": [1.65, 1.15, -0.35],
+      "fovDegrees": 64,
+      "sharedLandmarks": ["DOOR_KITCHEN_001", "KITCHEN_SHELVES_001", "WATER_PURIFIER_001", "DISH_RACK_001", "SINK_001"],
+      "confidence": 0.90
+    },
+    {
+      "imageId": "VIEW_03",
+      "file": "references/view_03.jpg",
+      "declaredViewpoint": "KITCHEN_VIEW_03",
+      "description": "Close-up of south-west L-counter corner, green-framed window, ceiling exhaust hood, 3-burner stove, grey tiles",
+      "position": [0.15, 1.32, -0.25],
+      "target": [-1.15, 1.10, 0.95],
+      "fovDegrees": 56,
+      "sharedLandmarks": ["KITCHEN_WINDOW_001", "STOVE_001", "KITCHEN_COUNTER_001", "KITCHEN_CEILING_001"],
+      "confidence": 0.91
+    },
+    {
+      "imageId": "VIEW_04",
+      "file": "references/view_04.jpg",
+      "declaredViewpoint": "KITCHEN_VIEW_04",
+      "description": "View from living room looking west through DOOR_KITCHEN_001 toward back counter, LPG cylinders, stool",
+      "position": [2.25, 1.40, -0.72],
+      "target": [-1.65, 0.95, -0.25],
+      "fovDegrees": 58,
+      "sharedLandmarks": ["DOOR_KITCHEN_001", "KITCHEN_COUNTER_001", "LPG_CYLINDER_001", "LPG_CYLINDER_002", "KITCHEN_STOOL_001"],
+      "confidence": 0.92
+    },
+    {
+      "imageId": "VIEW_05",
+      "file": "references/view_05.jpg",
+      "declaredViewpoint": "KITCHEN_VIEW_05",
+      "description": "Wide shot from kitchen entrance looking west across full L-counter, stove, sink, cylinders, and right shelves",
+      "position": [1.35, 1.42, -0.65],
+      "target": [-1.45, 0.95, 0.25],
+      "fovDegrees": 68,
+      "sharedLandmarks": ["KITCHEN_COUNTER_001", "STOVE_001", "KITCHEN_WINDOW_001", "KITCHEN_SHELVES_001", "LPG_CYLINDER_001"],
+      "confidence": 0.92
+    },
+    {
+      "imageId": "VIEW_06",
+      "file": "references/view_06.jpg",
+      "declaredViewpoint": "KITCHEN_VIEW_06",
+      "description": "Low-angle close-up of south counter with sink, stove, barred window, under-counter cartons, and LPG cylinder",
+      "position": [0.25, 1.05, 0.10],
+      "target": [-0.85, 0.85, 1.15],
+      "fovDegrees": 60,
+      "sharedLandmarks": ["SINK_001", "KITCHEN_WINDOW_001", "STOVE_001", "STORAGE_CARTONS_001", "LPG_CYLINDER_001"],
+      "confidence": 0.90
+    }
+  ]
+}

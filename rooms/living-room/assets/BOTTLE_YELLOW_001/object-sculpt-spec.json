@@ -1,0 +1,12 @@
+{
+  "targetName": "BOTTLE_YELLOW_001",
+  "targetId": "bottle_yellow_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_003",
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "small-accessory",
+  "description": "Yellow plastic water bottle on floor near coffee table and chair"
+}

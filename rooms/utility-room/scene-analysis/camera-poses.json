@@ -1,0 +1,11 @@
+{
+  "kind": "img2threejs.camera-poses",
+  "version": 1,
+  "roomId": "UTILITY_ROOM_001",
+  "cameras": [
+    { "imageId": "VIEW_01", "file": "references/view_01.jpg", "declaredViewpoint": "UTILITY_VIEW_01", "position": [-1.85, 1.32, 0.0], "target": [1.80, 1.10, 0.0], "fovDegrees": 60 },
+    { "imageId": "VIEW_02", "file": "references/view_02.jpg", "declaredViewpoint": "UTILITY_VIEW_02", "position": [0.40, 1.25, -0.25], "target": [1.45, 1.35, 0.62], "fovDegrees": 62 },
+    { "imageId": "VIEW_03", "file": "references/view_03.jpg", "declaredViewpoint": "UTILITY_VIEW_03", "position": [1.15, 1.38, -0.05], "target": [-1.65, 0.95, 0.05], "fovDegrees": 66 },
+    { "imageId": "VIEW_04", "file": "references/view_04.jpg", "declaredViewpoint": "UTILITY_VIEW_04", "position": [-0.35, 1.35, 0.15], "target": [1.65, 1.05, -0.20], "fovDegrees": 62 }
+  ]
+}

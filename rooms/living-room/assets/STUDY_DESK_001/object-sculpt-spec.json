@@ -1,0 +1,12 @@
+{
+  "targetName": "STUDY_DESK_001",
+  "targetId": "study_desk_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003"
+  ],
+  "geometryFactoryRef": null,
+  "category": "major-furniture",
+  "description": "Blue and white kids study desk + attached chair under balcony window"
+}

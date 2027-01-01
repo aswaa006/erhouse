@@ -1,0 +1,28 @@
+{
+  "kind": "img2threejs.environment-lighting-spec",
+  "version": 1,
+  "roomId": "KITCHEN_001",
+  "naturalLight": {
+    "source": "KITCHEN_WINDOW_001 (south barred window)",
+    "direction": [0.2, -0.7, -0.65],
+    "intensity": 0.85,
+    "color": "#fff5e6"
+  },
+  "artificialLight": [
+    {
+      "id": "KITCHEN_CEILING_BULB",
+      "type": "point",
+      "position": [-0.55, 2.55, 0.0],
+      "intensity": 1.35,
+      "color": "#fff4e4",
+      "range": 7.0
+    }
+  ],
+  "ambient": {
+    "hemisphereSky": "#ffefe2",
+    "hemisphereGround": "#7a7266",
+    "intensity": 0.55
+  },
+  "toneMapping": "ACESFilmic",
+  "exposure": 1.05
+}

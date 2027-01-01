@@ -1,0 +1,26 @@
+{
+  "kind": "img2threejs.scene-sculpt-spec",
+  "version": 1,
+  "roomId": "ROOM_001",
+  "roomName": "Residential Living Room",
+  "roomBoundaries": {
+    "width": 3.4,
+    "depth": 4.8,
+    "height": 2.95,
+    "dimensionSource": "estimated",
+    "estimated": true,
+    "notes": "Estimated from ~0.45m floor tiles (7.5x10.5 grid) and ~2.0m standard door height."
+  },
+  "transientOccupantsExcluded": [
+    {
+      "imageId": "IMG_001",
+      "description": "Person standing inside kitchen doorway in VIEW_01",
+      "action": "excluded-from-reconstruction"
+    }
+  ],
+  "inventory": {
+    "architectureCount": 14,
+    "uniqueObjectCount": 16,
+    "lightingFixtures": ["TUBE_LIGHT_001", "KITCHEN_BULB_001"]
+  }
+}

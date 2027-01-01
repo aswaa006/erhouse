@@ -1,0 +1,16 @@
+{
+  "kind": "img2threejs.scene-sculpt-spec",
+  "version": 1,
+  "roomId": "TOILET_ROOM_001",
+  "dimensionsMeters": { "widthX": 1.50, "depthZ": 1.00, "heightY": 2.95 },
+  "houseConnection": {
+    "connectedRoom": "UTILITY_ROOM_001",
+    "doorId": "UTILITY_DOOR_002",
+    "worldOffset": [-0.25, 0.0, -5.62],
+    "doorWorldPosition": [0.56, 0.0, -5.62]
+  },
+  "raisedPlatform": {
+    "xRangeLocal": [-0.75, 0.40],
+    "heightY": 0.22
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "img2threejs.house-spatial-layout",
+  "version": 1,
+  "houseId": "my-house",
+  "coordinateSystem": "living-room world origin [0, 0, 0], Y-up meters",
+  "roomOffsets": {
+    "living-room": [0, 0, 0],
+    "bedroom": [-3.32, 0.0, -4.40],
+    "kitchen": [-3.40, 0.0, 1.67],
+    "next-room": [-3.38, 0.0, -1.05],
+    "utility-room": [1.62, 0.0, -3.09],
+    "bathroom": [-0.56, 0.0, -4.375],
+    "toilet": [-0.56, 0.0, -5.725]
+  }
+}

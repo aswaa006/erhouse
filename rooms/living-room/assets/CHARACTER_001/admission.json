@@ -1,0 +1,14 @@
+{
+  "admitted": true,
+  "reasons": [],
+  "provenance": {
+    "viewpoint": "front-closeup",
+    "sourcePath": "D:\\img2threejs\\work\\character-mode-a\\references\\ref_face_closeup.jpg",
+    "width": 720,
+    "height": 1296,
+    "foregroundCoverage": 0.7433,
+    "largestComponentFraction": 0.992,
+    "pHash": 16787353294148985058,
+    "duplicateOfHash": null
+  }
+}

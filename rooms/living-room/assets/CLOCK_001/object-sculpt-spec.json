@@ -1,0 +1,11 @@
+{
+  "targetName": "CLOCK_001",
+  "targetId": "clock_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_004"
+  ],
+  "geometryFactoryRef": null,
+  "category": "decorative-object",
+  "description": "Round wall clock mounted above arched opening"
+}

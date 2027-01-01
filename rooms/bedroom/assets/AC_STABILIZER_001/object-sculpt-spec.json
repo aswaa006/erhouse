@@ -1,0 +1,10 @@
+{
+  "targetName": "AC_STABILIZER_001",
+  "targetId": "ac_stabilizer_001",
+  "schemaVersion": "2.1",
+  "sourceImages": [
+    "IMG_006"
+  ],
+  "category": "electronics-appliance",
+  "description": "White voltage stabilizer box beside AC unit"
+}

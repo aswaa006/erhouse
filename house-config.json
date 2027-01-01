@@ -1,0 +1,16 @@
+{
+  "kind": "img2threejs.house-config",
+  "version": 1,
+  "houseId": "my-house",
+  "owner": "aswath",
+  "primaryRoom": "living-room",
+  "rooms": [
+    { "id": "living-room", "roomId": "ROOM_001", "offset": [0, 0, 0], "rotY": 0 },
+    { "id": "bedroom", "roomId": "BEDROOM_001", "offset": [-3.32, 0.0, -4.40], "rotY": 0 },
+    { "id": "kitchen", "roomId": "KITCHEN_001", "offset": [-3.40, 0.0, 1.67], "rotY": 0 },
+    { "id": "next-room", "roomId": "NEXT_ROOM_001", "offset": [-3.38, 0.0, -1.05], "rotY": 0 },
+    { "id": "utility-room", "roomId": "UTILITY_ROOM_001", "offset": [1.62, 0.0, -3.09], "rotY": 0 },
+    { "id": "bathroom", "roomId": "BATHROOM_001", "offset": [-0.56, 0.0, -4.375], "rotY": 0 },
+    { "id": "toilet", "roomId": "TOILET_ROOM_001", "offset": [-0.56, 0.0, -5.725], "rotY": 0 }
+  ]
+}

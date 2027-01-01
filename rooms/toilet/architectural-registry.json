@@ -1,0 +1,14 @@
+{
+  "kind": "img2threejs.architectural-registry",
+  "version": 1,
+  "roomId": "TOILET_ROOM_001",
+  "components": [
+    { "id": "TOILET_FLOOR_001", "factoryPath": "architecture/TOILET_FLOOR_001/createComponent.ts", "bounds": [1.62, 0.08, 1.00] },
+    { "id": "TOILET_PLATFORM_001", "factoryPath": "architecture/TOILET_PLATFORM_001/createComponent.ts", "bounds": [1.15, 0.22, 1.00] },
+    { "id": "TOILET_CEILING_001", "factoryPath": "architecture/TOILET_CEILING_001/createComponent.ts", "bounds": [1.50, 0.08, 1.00] },
+    { "id": "TOILET_WALL_WEST_001", "factoryPath": "architecture/TOILET_WALL_WEST_001/createComponent.ts", "bounds": [0.14, 2.95, 1.00] },
+    { "id": "TOILET_WALL_EAST_001", "factoryPath": "architecture/TOILET_WALL_EAST_001/createComponent.ts", "bounds": [0.14, 2.95, 1.00] },
+    { "id": "TOILET_WALL_NORTH_001", "factoryPath": "architecture/TOILET_WALL_NORTH_001/createComponent.ts", "bounds": [1.50, 2.95, 0.14] },
+    { "id": "TOILET_WALL_SOUTH_001", "factoryPath": "architecture/TOILET_WALL_SOUTH_001/createComponent.ts", "bounds": [1.50, 2.95, 0.14] }
+  ]
+}

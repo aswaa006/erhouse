@@ -1,0 +1,43 @@
+{
+  "kind": "img2threejs.architecture-sculpt-spec",
+  "version": 1,
+  "archId": "DOOR_KITCHEN_001",
+  "kindType": "door",
+  "name": "Kitchen Entrance Frame, Open Door & Visible Kitchen Alcove",
+  "dimensions": {
+    "width": 0.16,
+    "height": 2.08,
+    "depth": 0.9,
+    "estimated": true
+  },
+  "position": [
+    -1.7,
+    0.0,
+    -0.95
+  ],
+  "orientation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "materials": [
+    {
+      "id": "door_green",
+      "baseColor": "#98c493",
+      "roughness": 0.52,
+      "metalness": 0.0
+    }
+  ],
+  "surfaceDetails": [
+    "Green painted wood frame",
+    "Open green door leaf",
+    "Visible tiled kitchen alcove with counter & shelf"
+  ],
+  "sourceImages": [
+    "IMG_001",
+    "IMG_003",
+    "IMG_004"
+  ],
+  "evidenceClass": "observed",
+  "confidence": 0.88
+}
