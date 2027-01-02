@@ -35,5 +35,14 @@ export function createKITCHENDOOR001(options: ArchitectureBuildOptions = {}): TH
   hingeR.add(leafR);
 
   g.add(hingeL, hingeR);
+  g.userData.a3jsDoor = {
+    id: 'KITCHEN_DOOR_001',
+    label: 'Kitchen Door',
+    open: true,
+    hinges: [
+      { pivot: hingeL, closedRotationY: Math.PI / 2, openRotationY: 0.06 },
+      { pivot: hingeR, closedRotationY: -Math.PI / 2, openRotationY: -0.06 },
+    ],
+  };
   return g;
 }

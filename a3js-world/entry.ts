@@ -1,6 +1,7 @@
 import type * as THREE from "three";
 import { createCombinedHouseScene } from "../scene/house-assembly";
 import { CharacterAnimator } from "../rooms/living-room/assets/CHARACTER_001/characterAnimator";
+import { InteractiveDoorManager, type InteractiveDoor } from "../runtime/doors/doorSystem";
 
 export interface A3JSHouseRuntimeContext {
   THREE: typeof THREE;
@@ -17,6 +18,7 @@ export interface A3JSHouseRuntimeContext {
   };
   registerDisposable: (resource: { dispose: () => void }) => void;
   registerUpdate?: (cb: (dt: number) => void) => void;
+  registerDoor?: (door: InteractiveDoor) => void;
   addInteraction: (interaction: {
     id: string;
     label: string;
@@ -27,7 +29,7 @@ export interface A3JSHouseRuntimeContext {
 /**
  * Universal A3JS Open World entry point for Erode House.
  * Uses the same canonical `createCombinedHouseScene(renderer)` as standalone Erode House,
- * preserves all 7 rooms, furniture, lighting, and `CHARACTER_001` with its idle animation.
+ * preserves all 7 rooms, furniture, lighting, `CHARACTER_001`, and registers all interactive doors.
  */
 export async function createHouse(context: A3JSHouseRuntimeContext): Promise<THREE.Group> {
   const { THREE } = context;
@@ -51,6 +53,19 @@ export async function createHouse(context: A3JSHouseRuntimeContext): Promise<THR
   for (const child of [...combined.scene.children]) {
     house.add(child);
   }
+
+  // Register interactive doors via canonical door system
+  const doorManager = new InteractiveDoorManager(house);
+  for (const door of doorManager.doors) {
+    context.registerDoor?.(door);
+  }
+  context.registerUpdate?.((dt) => {
+    doorManager.update(dt);
+    house.traverse((obj) => {
+      if (obj.name === "CEILING_FAN_rotor") obj.rotation.y += dt * 4.5;
+    });
+  });
+  context.registerDisposable({ dispose: () => doorManager.dispose() });
 
   // Preserve CHARACTER_001 as the house's resident character with its original idle animation
   const resident = house.getObjectByName("CHARACTER_001");

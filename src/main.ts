@@ -3,6 +3,7 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { createCombinedHouseScene } from "/house/scene/house-assembly.ts";
 import { SPATIAL_LAYOUT } from "/project/scene/spatial-layout.ts";
 import { CharacterController } from "/runtime/character-controller/characterController.ts";
+import { InteractiveDoorManager } from "/runtime/doors/doorSystem.ts";
 
 const loadingOverlay = document.getElementById("loading-overlay") as HTMLDivElement;
 const errorBox = document.getElementById("error-box") as HTMLDivElement;
@@ -10,6 +11,7 @@ const playBtn = document.getElementById("play-btn") as HTMLButtonElement;
 const camBtn = document.getElementById("cam-btn") as HTMLButtonElement;
 const completeBtn = document.getElementById("complete-btn") as HTMLButtonElement;
 const statusEl = document.getElementById("status") as HTMLDivElement;
+const doorPromptEl = document.getElementById("door-prompt") as HTMLDivElement;
 
 try {
   const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -46,7 +48,23 @@ try {
       })
     : null;
 
-  window.addEventListener("keydown", (e) => controller?.onKeyDown(e.code));
+  const doorManager = new InteractiveDoorManager(scene);
+  if (controller) {
+    for (const d of doorManager.doors) {
+      controller.doorOpenState[d.id] = d.isPassable;
+    }
+  }
+
+  window.addEventListener("keydown", (e) => {
+    controller?.onKeyDown(e.code);
+    if (e.code === "KeyE" && controller) {
+      const nearest = doorManager.findNearestDoor(controller.character.position);
+      if (nearest) {
+        nearest.toggle();
+        controller.doorOpenState[nearest.id] = nearest.isPassable;
+      }
+    }
+  });
   window.addEventListener("keyup", (e) => controller?.onKeyUp(e.code));
   window.addEventListener("mousemove", (e) => {
     if (document.pointerLockElement === renderer.domElement) {
@@ -101,10 +119,27 @@ try {
   function animate() {
     requestAnimationFrame(animate);
     const dt = Math.min(clock.getDelta(), 0.05);
+    doorManager.update(dt);
+    scene.traverse((obj) => {
+      if (obj.name === "CEILING_FAN_rotor") obj.rotation.y += dt * 4.5;
+    });
     if (completeView) {
       orbit.update();
+      doorPromptEl.style.display = "none";
     } else {
       controller?.update(dt);
+      if (controller) {
+        const nearest = doorManager.findNearestDoor(controller.character.position);
+        if (nearest) {
+          const action = nearest.state === "LOCKED" ? "Locked" : nearest.isOpen ? "Close" : "Open";
+          doorPromptEl.innerHTML = nearest.state === "LOCKED"
+            ? `<b>${nearest.label}</b> (Locked)`
+            : `Press <b>E</b> — ${action} <b>${nearest.label}</b>`;
+          doorPromptEl.style.display = "block";
+        } else {
+          doorPromptEl.style.display = "none";
+        }
+      }
     }
     renderer.render(scene, camera);
   }
