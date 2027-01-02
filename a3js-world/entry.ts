@@ -31,6 +31,14 @@ export async function createHouse(context: A3JSHouseRuntimeContext): Promise<THR
 
   const combined = createCombinedHouseScene(undefined);
 
+  // Remove the standalone playable character mesh so only the Open World avatar is shown
+  const human =
+    combined.assets.getObjectByName("CHARACTER_001") ??
+    combined.scene.getObjectByName("CHARACTER_001");
+  if (human?.parent) {
+    human.parent.remove(human);
+  }
+
   // Move all room groups, architecture, furniture, and interior lights from combined.scene
   // while skipping global sky/sun lights that belong to the shared neighbourhood.
   for (const child of [...combined.scene.children]) {
@@ -38,9 +46,6 @@ export async function createHouse(context: A3JSHouseRuntimeContext): Promise<THR
       child instanceof THREE.HemisphereLight ||
       child instanceof THREE.DirectionalLight
     ) {
-      continue;
-    }
-    if (child.name === "CHARACTER_001") {
       continue;
     }
     house.add(child);
