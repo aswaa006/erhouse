@@ -13,6 +13,8 @@ import { createAssembledScene as createBathroomScene } from '/rooms/bathroom/sce
 import { SPATIAL_LAYOUT as BATHROOM_SPATIAL } from '/rooms/bathroom/scene/spatial-layout.ts';
 import { createAssembledScene as createToiletScene } from '/rooms/toilet/scene/scene-assembly.ts';
 import { SPATIAL_LAYOUT as TOILET_SPATIAL } from '/rooms/toilet/scene/spatial-layout.ts';
+import { createPlasticArmchairModel } from '/rooms/living-room/assets/CHAIR_PLASTIC_001/createModel.ts';
+import savedEdits from './saved-edits.json';
 
 export const BEDROOM_OFFSET: [number, number, number] = [-3.32, 0.0, -4.40];
 export const BEDROOM_ROT_Y = 0;
@@ -226,6 +228,41 @@ export function createCombinedHouseScene(renderer?: THREE.WebGLRenderer): {
       p.position[2] + TOILET_OFFSET[2],
     ] as [number, number, number],
   }));
+
+  // Apply canonical saved-edits.json (deleted, transforms, added) so standalone Vite, local preview, and A3JS Open World render the exact same scene
+  const edits = savedEdits as {
+    deleted?: string[];
+    transforms?: Record<string, { px: number; py: number; pz: number; rx: number; ry: number; rz: number; sx: number; sy: number; sz: number }>;
+    added?: Array<{ uid: string; exportName: string; px: number; py: number; pz: number; rx: number; ry: number; rz: number; sx: number; sy: number; sz: number }>;
+  };
+  const deletedSet = new Set(edits.deleted ?? []);
+  for (const id of deletedSet) {
+    const obj = scene.getObjectByName(id);
+    if (obj?.parent) obj.parent.remove(obj);
+  }
+  for (const [id, t] of Object.entries(edits.transforms ?? {})) {
+    if (deletedSet.has(id)) continue;
+    const obj = scene.getObjectByName(id);
+    if (obj) {
+      obj.position.set(t.px, t.py, t.pz);
+      obj.rotation.set(t.rx, t.ry, t.rz);
+      obj.scale.set(t.sx, t.sy, t.sz);
+    }
+  }
+  const addedFactories: Record<string, (opts?: { castShadow?: boolean; receiveShadow?: boolean }) => THREE.Group> = {
+    createPlasticArmchairModel,
+  };
+  for (const item of edits.added ?? []) {
+    if (deletedSet.has(item.uid) || scene.getObjectByName(item.uid)) continue;
+    const factory = addedFactories[item.exportName];
+    if (!factory) continue;
+    const obj = factory({ castShadow: true, receiveShadow: true });
+    obj.name = item.uid;
+    obj.position.set(item.px, item.py, item.pz);
+    obj.rotation.set(item.rx, item.ry, item.rz);
+    obj.scale.set(item.sx, item.sy, item.sz);
+    assets.add(obj);
+  }
 
   // Prevent overlapping shadow-map acne, flickering, and over-bright combined lighting across the house
   let primaryShadowLightSet = false;

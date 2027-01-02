@@ -957,6 +957,13 @@ const VIEWER_HTML = `<!doctype html>
         }
         for (const item of saved.added || []) {
           if (deletedIds.has(item.uid)) continue;
+          const existing = findEditable(item.uid);
+          if (existing) {
+            movableIds.add(item.uid);
+            addedMeta.set(item.uid, { moduleUrl: item.moduleUrl, exportName: item.exportName });
+            applyTransform(existing, item);
+            continue;
+          }
           const mod = await import(item.moduleUrl + '?t=' + Date.now());
           const factory = mod[item.exportName] || mod.default;
           if (typeof factory !== 'function') continue;
